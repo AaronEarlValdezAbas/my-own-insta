@@ -1,4 +1,4 @@
-const API_URI = "http://localhost:3000/posts";
+const API_URI = "https://jsonplaceholder.typicode.com/posts";
 let POST_DATA = [];
 let currentPostIndex = 0;
 
@@ -39,4 +39,18 @@ function loadNextPosts() {
   currentPostIndex += 10;
   displayPostList();
 }
+
+let scrollPos = 0;
+
+console.log(window.innerHeight);
+
+window.addEventListener("scroll", function(){
+  
+  // console.log(window.scrollY);
+  scrollPos = window.scrollY;
+  console.log(scrollPos);
+
+});
+
+
 init();
